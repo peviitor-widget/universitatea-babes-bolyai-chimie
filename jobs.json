@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427600",
-    "title": "INGINER CHIMIST",
-    "company": "LAJEDO SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
-    "status": "scraped",
-    "tags": [
-      "tehnologie chimică",
-      "chimie analitică"
-    ],
-    "matchPercentage": 92,
-    "reason": "Poziție de inginer chimist la nivel junior, aliniată direct cu formarea și competențele în chimie."
-  },
-  {
     "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
     "title": "Analist Calitate / Laborant",
     "company": "CARMISTIN AGRI S.R.L.",
@@ -25,32 +7,50 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "controlul calității",
-      "chimie analitică"
+      "analiza fizico-chimica",
+      "controlul calitatii"
     ],
-    "matchPercentage": 90,
-    "reason": "Rol de calitate/laborant cu analize fizico-chimice și control al conformității, foarte bine aliniat cu competențele de chimie."
+    "matchPercentage": 80,
+    "reason": "Analist calitate/laborant cu analize fizico-chimice și controlul calității produselor."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3389728",
     "title": "LABORANT CHIMIST",
     "company": "BUNGE ROMANIA SRL",
     "location": [
-      "Brăila",
+      "Traian",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.537Z",
+    "date": "2026-12-03T17:59:31.835Z",
     "status": "scraped",
     "tags": [
-      "controlul calității",
-      "chimie analitică"
+      "analiza laborator",
+      "controlul calitatii"
     ],
     "matchPercentage": 78,
-    "reason": "Rol de laborator chimist cu prelevare și analiză de probe, potrivit pentru competențe de analiză și control al calității."
+    "reason": "Laborant chimist pentru prelevare și analiză probe, controlul calității materiilor prime."
+  },
+  {
+    "url": "https://scandia.ro/joburi/operator-statie-de-epurare-a-apelor-uzate-si-incinerator",
+    "title": "Operator stație de epurare a apelor uzate și incinerator",
+    "company": "SCANDIA FOOD SRL",
+    "location": [
+      "Tulcea",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.826Z",
+    "status": "scraped",
+    "tags": [
+      "epurarea apelor",
+      "tratarea apelor"
+    ],
+    "matchPercentage": 75,
+    "reason": "Operator stație de epurare a apelor uzate, potrivire directă cu competențele de tratare a apelor, nivel entry adecvat."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
@@ -60,14 +60,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.078Z",
+    "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
       "analize clinice",
-      "chimie analitică"
+      "biochimie"
     ],
-    "matchPercentage": 70,
-    "reason": "Rol de laborator potrivit parțial pentru chimist/biochimist, dar descrierea postului este sumară."
+    "matchPercentage": 72,
+    "reason": "Rol de chimist/biochimist în laborator clinic, cu analize de laborator relevante biochimiei."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
@@ -77,31 +77,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.078Z",
+    "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
       "analize clinice",
-      "chimie analitică"
+      "biochimie"
     ],
-    "matchPercentage": 70,
-    "reason": "Rol de laborator potrivit parțial pentru chimist/biochimist, dar descrierea postului este sumară."
+    "matchPercentage": 72,
+    "reason": "Rol de chimist/biochimist în laborator clinic, cu analize de laborator relevante biochimiei."
   },
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/9190",
-    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
-    "company": "MED LIFE SA",
+    "url": "https://todayworkforce.ro/jobs/tehnician-calitate-industria-alimentara",
+    "title": "Tehnician Calitate – Industria Alimentara",
+    "company": "TODAY WORKFORCE S.R.L.",
     "location": [
-      "Bucuresti",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:22:29.757Z",
+    "date": "2026-12-03T17:59:31.940Z",
     "status": "scraped",
     "tags": [
-      "biochimie",
-      "analize clinice"
+      "controlul calității",
+      "biochimie"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol de biochimist în laborator clinic, parțial relevant pentru biochimie și analize de laborator."
+    "matchPercentage": 65,
+    "reason": "Tehnician calitate în industria alimentară acceptă studii chimice/biochimice, dar sarcinile sunt preponderent siguranță alimentară, nu analiză chimică avansată."
   }
 ]
