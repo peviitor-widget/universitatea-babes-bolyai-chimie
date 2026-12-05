@@ -10,47 +10,46 @@
     "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "analiza fizico-chimica",
-      "controlul calitatii"
+      "controlul calității",
+      "analize fizico-chimice"
+    ],
+    "matchPercentage": 82,
+    "reason": "Analist calitate/laborant cu analize fizico-chimice, microbiologice și nutriționale, potrivire directă pe controlul calității și laborator."
+  },
+  {
+    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
+    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
+    "company": "KRONOSPAN SEBES SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:40:17.053Z",
+    "status": "scraped",
+    "tags": [
+      "tehnologie chimică",
+      "procese industriale"
     ],
     "matchPercentage": 80,
-    "reason": "Analist calitate/laborant cu analize fizico-chimice și controlul calității produselor."
+    "reason": "Rol de inginer chimist în producția de formaldehidă, cu sarcini directe de tehnologie și procese chimice industriale, la nivel de entry/mid."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3389728",
-    "title": "LABORANT CHIMIST",
-    "company": "BUNGE ROMANIA SRL",
+    "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
+    "title": "Biolog/ Biochimist/ Chimist",
+    "company": "SYNEVO ROMANIA SRL",
     "location": [
-      "Traian",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.835Z",
+    "date": "2026-12-04T14:19:41.919Z",
     "status": "scraped",
     "tags": [
-      "analiza laborator",
-      "controlul calitatii"
+      "analize clinice",
+      "biochimie"
     ],
-    "matchPercentage": 78,
-    "reason": "Laborant chimist pentru prelevare și analiză probe, controlul calității materiilor prime."
-  },
-  {
-    "url": "https://scandia.ro/joburi/operator-statie-de-epurare-a-apelor-uzate-si-incinerator",
-    "title": "Operator stație de epurare a apelor uzate și incinerator",
-    "company": "SCANDIA FOOD SRL",
-    "location": [
-      "Tulcea",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.826Z",
-    "status": "scraped",
-    "tags": [
-      "epurarea apelor",
-      "tratarea apelor"
-    ],
-    "matchPercentage": 75,
-    "reason": "Operator stație de epurare a apelor uzate, potrivire directă cu competențele de tratare a apelor, nivel entry adecvat."
+    "matchPercentage": 80,
+    "reason": "Chimist debutant în laborator de chimie clinică, cu analize de laborator direct relevante pentru competențele de analiză clinică și biochimie."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
@@ -66,41 +65,25 @@
       "analize clinice",
       "biochimie"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de chimist/biochimist în laborator clinic, cu analize de laborator relevante biochimiei."
+    "matchPercentage": 78,
+    "reason": "Post de chimist/biochimist în laborator clinico-medical, cu aplicare directă a analizelor de laborator și biochimiei."
   },
   {
-    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
-    "title": "Biolog/Chimist/Biochimist",
-    "company": "BIOCLINICA SA",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3389728",
+    "title": "LABORANT CHIMIST",
+    "company": "BUNGE ROMANIA SRL",
     "location": [
-      "România"
+      "Traian",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
-    "status": "scraped",
-    "tags": [
-      "analize clinice",
-      "biochimie"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de chimist/biochimist în laborator clinic, cu analize de laborator relevante biochimiei."
-  },
-  {
-    "url": "https://todayworkforce.ro/jobs/tehnician-calitate-industria-alimentara",
-    "title": "Tehnician Calitate – Industria Alimentara",
-    "company": "TODAY WORKFORCE S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.940Z",
+    "date": "2026-12-03T17:59:31.835Z",
     "status": "scraped",
     "tags": [
       "controlul calității",
-      "biochimie"
+      "analiză laborator"
     ],
-    "matchPercentage": 65,
-    "reason": "Tehnician calitate în industria alimentară acceptă studii chimice/biochimice, dar sarcinile sunt preponderent siguranță alimentară, nu analiză chimică avansată."
+    "matchPercentage": 75,
+    "reason": "Laborant chimist entry-level cu prelevare și analiză de probe și controlul calității, potrivit competențelor de laborator."
   }
 ]
