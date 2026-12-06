@@ -1,39 +1,5 @@
 [
   {
-    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
-    "title": "Analist Calitate / Laborant",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.014Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calității",
-      "analize fizico-chimice"
-    ],
-    "matchPercentage": 82,
-    "reason": "Analist calitate/laborant cu analize fizico-chimice, microbiologice și nutriționale, potrivire directă pe controlul calității și laborator."
-  },
-  {
-    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
-    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
-    "company": "KRONOSPAN SEBES SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:40:17.053Z",
-    "status": "scraped",
-    "tags": [
-      "tehnologie chimică",
-      "procese industriale"
-    ],
-    "matchPercentage": 80,
-    "reason": "Rol de inginer chimist în producția de formaldehidă, cu sarcini directe de tehnologie și procese chimice industriale, la nivel de entry/mid."
-  },
-  {
     "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
     "title": "Biolog/ Biochimist/ Chimist",
     "company": "SYNEVO ROMANIA SRL",
@@ -42,48 +8,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:19:41.919Z",
+    "date": "2026-12-05T15:12:28.756Z",
     "status": "scraped",
     "tags": [
-      "analize clinice",
+      "analize laborator",
       "biochimie"
     ],
-    "matchPercentage": 80,
-    "reason": "Chimist debutant în laborator de chimie clinică, cu analize de laborator direct relevante pentru competențele de analiză clinică și biochimie."
-  },
-  {
-    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
-    "title": "Biolog/Chimist/Biochimist",
-    "company": "BIOCLINICA SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
-    "status": "scraped",
-    "tags": [
-      "analize clinice",
-      "biochimie"
-    ],
-    "matchPercentage": 78,
-    "reason": "Post de chimist/biochimist în laborator clinico-medical, cu aplicare directă a analizelor de laborator și biochimiei."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3389728",
-    "title": "LABORANT CHIMIST",
-    "company": "BUNGE ROMANIA SRL",
-    "location": [
-      "Traian",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.835Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calității",
-      "analiză laborator"
-    ],
-    "matchPercentage": 75,
-    "reason": "Laborant chimist entry-level cu prelevare și analiză de probe și controlul calității, potrivit competențelor de laborator."
+    "matchPercentage": 92,
+    "reason": "Post de chimist/biochimist în laborator de chimie, acceptă și debutanți."
   }
 ]
