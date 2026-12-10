@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:39:36.847Z",
+    "date": "2026-12-09T19:57:30.270Z",
     "status": "scraped",
     "tags": [
-      "biochimie",
-      "analize clinice"
+      "chimie analitică",
+      "analize laborator"
     ],
-    "matchPercentage": 82,
-    "reason": "Chimist debutant/specialist în departamentul de chimie al laboratorului clinic, potrivit cu biochimia și analizele clinice de laborator."
+    "matchPercentage": 95,
+    "reason": "Post de chimist/biochimist în departamentul de chimie, deschis explicit și pentru debutanți."
   },
   {
     "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
@@ -25,13 +25,31 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-08T18:04:09.089Z",
+    "date": "2026-12-09T20:34:31.327Z",
     "status": "scraped",
     "tags": [
       "tehnologie chimică",
       "procese industriale"
     ],
-    "matchPercentage": 78,
-    "reason": "Inginer chimist în producția de formaldehidă, folosește direct tehnologia chimică și procesele industriale, nivel potrivit unui absolvent."
+    "matchPercentage": 82,
+    "reason": "Rol de inginer chimist în producție de formaldehidă, aliniat direct cu tehnologia chimică și procesele industriale."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/9190",
+    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:02:47.600Z",
+    "status": "scraped",
+    "tags": [
+      "biochimie",
+      "analize laborator"
+    ],
+    "matchPercentage": 68,
+    "reason": "Laborator clinic cu componente de biochimie, relevant parțial, dar anunțul vizează biolog/biochimist, nu explicit chimist."
   }
 ]
